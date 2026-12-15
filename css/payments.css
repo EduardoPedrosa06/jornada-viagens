@@ -1,0 +1,91 @@
+.payments {
+    padding: 0 24px;
+    margin: 0 auto 104px;
+    box-sizing: border-box;
+    max-width: 696px;
+}
+
+.payments .content-title {
+    font-size: 28px;
+    font-weight: var(--tittles-weight);
+    margin: 0 0 24px;
+}
+
+.payments .content-text {
+    font-size: 20px;
+    font-weight: var(--text-weight);
+    line-height: 32px;
+}
+
+
+.payments .image-gallery {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    height: 460px;
+    margin-top: 24px;
+}
+
+.payments .image-gallery .image {
+    border-radius: 16px;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.payments .image-gallery .image.bag {
+    background-image: url(../img/gallery1-mobile.png);
+}
+
+.payments .image-gallery .image.passport {
+    background-image: url(../img/gallery2-mobile.png);
+}
+
+.payments .image-gallery .image.people {
+    background-image: url(../img/gallery3-mobile.png);
+}
+
+.payments .image-gallery .image.colspan-2 {
+    grid-column: span 2;
+}
+
+@media screen and (min-width: 768px) {
+    .payments .image-gallery .image.bag {
+        background-image: url(../img/gallery1-tablet.png);
+    }
+
+    .payments .image-gallery .image.passport {
+        background-image: url(../img/gallery2-tablet.png);
+    }
+
+    .payments .image-gallery .image.people {
+        background-image: url(../img/gallery3-tablet.png);
+    }
+}
+
+@media screen and (min-width: 1024px) {
+    .payments {
+        max-width: 948px;
+    }
+}
+
+@media screen and (min-width: 1440px) {
+    .payments {
+        max-width: 1248px;
+    }
+
+    .payments .content-container {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+    }
+
+    .payments .text-content {
+        width: 360px;
+    }
+
+    .payments .image-gallery {
+        width: 790px;
+        margin-top: 0;
+    }
+}

@@ -3,8 +3,42 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- SEO: título e descrição que aparecem no Google -->
+    <title>Jornada Viagens | Pacotes de viagem nacionais e internacionais</title>
+    <meta
+      name="description"
+      content="Agência de viagens com pacotes nacionais e internacionais, hotel + aéreo, transfer e seguro viagem. Parcele em até 12x ou ganhe 10% de desconto no Pix."
+    />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#000000" />
+
+    <!-- Como o link aparece quando é compartilhado (WhatsApp, LinkedIn, Facebook) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:site_name" content="Jornada Viagens" />
+    <meta property="og:title" content="Jornada Viagens | Pacotes de viagem nacionais e internacionais" />
+    <meta
+      property="og:description"
+      content="Viagens inesquecíveis com hotel + aéreo, transfer e seguro viagem. Parcele em até 12x."
+    />
+    <meta property="og:image" content="img/hero-desktop.png" />
+
+    <link rel="icon" href="favico.png" type="image/png" />
     <link rel="stylesheet" href="css/style.css" />
-    <title>Jornada Viagens</title>
+
+    <!-- Dados estruturados: ajudam o Google a entender que o site é uma agência de viagens -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "TravelAgency",
+        "name": "Jornada Viagens",
+        "description": "Agência de viagens com pacotes nacionais e internacionais, transfer e seguro viagem.",
+        "logo": "img/logo-footer.png",
+        "openingHours": "Mo-Sa 08:00-20:00",
+        "paymentAccepted": "Cartão de crédito, Pix"
+      }
+    </script>
   </head>
   <body>
     <header>
@@ -12,30 +46,28 @@
         <img
           class="img-mobile"
           src="img/bussola-jornada-branca.png"
-          alt="Bússola da logo Jornada Viagens na cor branca"
+          alt="Jornada Viagens - página inicial"
         />
         <img
           class="img-desktop"
           src="img/bussola-texto-jornada.png"
-          alt="Logo Jornada Viagens na cor branca"
+          alt="Jornada Viagens - página inicial"
         />
       </a>
       <div class="navigation-menu">
         <label for="menu">
-          <img src="img/menu.png" alt="Abrir menu" />
+          <img src="img/menu.png" alt="Abrir menu de navegação" />
         </label>
 
         <input type="checkbox" id="menu" hidden />
 
-        <nav>
+        <nav aria-label="Menu principal">
           <ul class="list-links">
             <li>
-              <a href="blog.html" title="Acessar Blog">Blog</a>
+              <a href="blog.html" title="Acessar o Blog">Blog</a>
             </li>
             <li>
-              <a href="pacotes.html" title="Acessar Pacotes de viagem"
-                >Pacotes de viagem</a
-              >
+              <a href="pacotes.html" title="Acessar Pacotes de viagem">Pacotes de viagem</a>
             </li>
             <li>
               <a href="contato.html" title="Acessar Contato">Contato</a>
@@ -45,272 +77,265 @@
       </div>
     </header>
 
-    <section class="hero">
-      <div class="hero-img"></div>
-      <h2 class="hero-h2">
-        Somos uma agência apaixonada por criar viagens inesquecíveis. Do destino
-        à seleção das atividades, cuidamos de todos os detalhes para que você
-        aproveite ao máximo cada momento da sua jornada!
-      </h2>
-    </section>
+    <main>
+      <section class="hero" aria-label="Apresentação da Jornada Viagens">
+        <div class="hero-img" role="img" aria-label="Pessoa navegando de canoa em um rio cercado por palmeiras"></div>
+        <h1 class="hero-h2">
+          Somos uma agência apaixonada por criar viagens inesquecíveis. Do
+          destino à seleção das atividades, cuidamos de todos os detalhes para
+          que você aproveite ao máximo cada momento da sua jornada!
+        </h1>
+      </section>
 
-    <section class="offers">
-      <div class="section-tittle">
-        <h2>Ofertas da Semana</h2>
-        <hr />
-      </div>
-      <div class="offers-cards">
-        <article class="card japao">
-          <header>
-            <p>HOTEL + AÉREO</p>
-            <h3>
-              Japão <br />
-              <span>R$ 4000</span>
-            </h3>
-          </header>
-          <footer>
-            <a href="#" class="button">Ver detalhes</a>
-          </footer>
-        </article>
-        <article class="card san-andreas">
-          <header>
-            <p>HOTEL + AÉREO</p>
-            <h3>
-              San Andreas <br />
-              <span>R$ 3000</span>
-            </h3>
-          </header>
-          <footer>
-            <a href="#" class="button">Ver detalhes</a>
-          </footer>
-        </article>
-        <article class="card paraiba">
-          <header>
-            <p>HOTEL + AÉREO</p>
-            <h3>
-              Paraíba <br />
-              <span>R$ 1200</span>
-            </h3>
-          </header>
-          <footer>
-            <a href="#" class="button">Ver detalhes</a>
-          </footer>
-        </article>
-        <article class="card manaus">
-          <header>
-            <p>HOTEL + AÉREO</p>
-            <h3>
-              Manaus <br />
-              <span>R$ 1600</span>
-            </h3>
-          </header>
-          <footer>
-            <a href="#" class="button">Ver detalhes</a>
-          </footer>
-        </article>
-      </div>
-    </section>
+      <section class="offers" aria-labelledby="titulo-ofertas">
+        <div class="section-tittle">
+          <h2 id="titulo-ofertas">Ofertas da Semana</h2>
+          <hr />
+        </div>
+        <div class="offers-cards">
+          <article class="card japao">
+            <header>
+              <p>HOTEL + AÉREO</p>
+              <h3>
+                Japão <br />
+                <span>R$ 4.000</span>
+              </h3>
+            </header>
+            <footer>
+              <a href="#" class="button" aria-label="Ver detalhes da oferta Japão, hotel e aéreo por R$ 4.000">Ver detalhes</a>
+            </footer>
+          </article>
+          <article class="card san-andreas">
+            <header>
+              <p>HOTEL + AÉREO</p>
+              <h3>
+                San Andreas <br />
+                <span>R$ 3.000</span>
+              </h3>
+            </header>
+            <footer>
+              <a href="#" class="button" aria-label="Ver detalhes da oferta San Andreas, hotel e aéreo por R$ 3.000">Ver detalhes</a>
+            </footer>
+          </article>
+          <article class="card paraiba">
+            <header>
+              <p>HOTEL + AÉREO</p>
+              <h3>
+                Paraíba <br />
+                <span>R$ 1.200</span>
+              </h3>
+            </header>
+            <footer>
+              <a href="#" class="button" aria-label="Ver detalhes da oferta Paraíba, hotel e aéreo por R$ 1.200">Ver detalhes</a>
+            </footer>
+          </article>
+          <article class="card manaus">
+            <header>
+              <p>HOTEL + AÉREO</p>
+              <h3>
+                Manaus <br />
+                <span>R$ 1.600</span>
+              </h3>
+            </header>
+            <footer>
+              <a href="#" class="button" aria-label="Ver detalhes da oferta Manaus, hotel e aéreo por R$ 1.600">Ver detalhes</a>
+            </footer>
+          </article>
+        </div>
+      </section>
 
-    <section class="categories">
-      <div class="section-tittle">
-        <h2>Busque por categoria</h2>
-        <hr />
-      </div>
-      <div class="categories-cards">
-        <a
-          class="card"
-          href="#"
-          title="Busque pela categoria Pacotes Nacionais"
-        >
-          <img
-            src="img/icone-caminhada.png"
-            alt="Ícone cinza representando uma pessoa fazendo trekking"
-          />
-          <h3>
-            Pacotes <br />
-            Nacionais
-          </h3>
-        </a>
-        <a
-          class="card"
-          href="#"
-          title="Busque pela categoria Pacotes Internacionais"
-        >
-          <img
-            src="img/icone-aviao.png"
-            alt="Ícone cinza representando um avião voando"
-          />
-          <h3>
-            Pacotes <br />
-            Internacionais
-          </h3>
-        </a>
-        <a class="card" href="#" title="Busque pela categoria Transfer">
-          <img
-            src="img/icone-onibus.png"
-            alt="Ícone cinza representando um ônibus"
-          />
-          <h3>Transfer</h3>
-        </a>
-        <a class="card" href="#" title="Busque pela categoria Seguro Viagem">
-          <img
-            src="img/icone-planeta.png"
-            alt="Ícone cinza representando um globo com um cadeado no canto superior direito"
-          />
-          <h3>
-            Seguro <br />
-            Viagem
-          </h3>
-        </a>
-      </div>
-    </section>
-    <section class="destinations">
-      <div class="section-tittle">
-        <h2>Destinos Populares</h2>
-        <hr />
-      </div>
-      <div class="destination-items">
-        <article class="item tokyo">
-          <header>
-            <div class="img-item"></div>
-            <h3 class="content-title">Tokyo</h3>
-          </header>
-          <p class="content-text">
-            Tóquio é uma cidade vibrante e cosmopolita, com seus templos
-            históricos, museus de arte moderna e arranha-céus icônicos. Não
-            perca a chance de mergulhar em sua atmosfera fascinante.
-          </p>
-          <footer>
-            <a
-              href="#"
-              class="button"
-              title="Veja mais detalhes do destino Tokyo"
-              >Ver detalhes</a
-            >
-          </footer>
-        </article>
-        <article class="item osaka">
-          <header>
-            <div class="img-item"></div>
-            <h3 class="content-title">Osaka</h3>
-          </header>
-          <p class="content-text">
-            Osaka é uma cidade agitada e moderna no Japão. A cidade é famosa por
-            sua gastronomia deliciosa e por ser um excelente ponto de partida
-            para explorar outras cidades japonesas próximas.
-          </p>
-          <footer>
-            <a
-              href="#"
-              class="button"
-              title="Veja mais detalhes do destino Osaka"
-              >Ver detalhes</a
-            >
-          </footer>
-        </article>
-      </div>
-    </section>
-    <section class="payments">
-      <div class="section-tittle">
-        <h2>Condições de Pagamento</h2>
-        <hr />
-      </div>
-      <div class="content-container">
-        <div class="text-content">
-          <h3 class="content-title">Parcelamento em até 12x!</h3>
-          <p class="content-text">
-            Viaje pagando em até 12 parcelas no cartão, à vista no crédito com
-            5% de desconto ou no Pix com 10% de desconto!
-          </p>
+      <section class="categories" aria-labelledby="titulo-categorias">
+        <div class="section-tittle">
+          <h2 id="titulo-categorias">Busque por categoria</h2>
+          <hr />
         </div>
-        <div class="image-gallery">
-          <div class="image bag"></div>
-          <div class="image passport"></div>
-          <div class="image people colspan-2"></div>
+        <div class="categories-cards">
+          <a class="card" href="#" title="Busque pela categoria Pacotes Nacionais">
+            <img src="img/icone-caminhada.png" alt="" loading="lazy" />
+            <h3>
+              Pacotes <br />
+              Nacionais
+            </h3>
+          </a>
+          <a class="card" href="#" title="Busque pela categoria Pacotes Internacionais">
+            <img src="img/icone-aviao.png" alt="" loading="lazy" />
+            <h3>
+              Pacotes <br />
+              Internacionais
+            </h3>
+          </a>
+          <a class="card" href="#" title="Busque pela categoria Transfer">
+            <img src="img/icone-onibus.png" alt="" loading="lazy" />
+            <h3>Transfer</h3>
+          </a>
+          <a class="card" href="#" title="Busque pela categoria Seguro Viagem">
+            <img src="img/icone-planeta.png" alt="" loading="lazy" />
+            <h3>
+              Seguro <br />
+              Viagem
+            </h3>
+          </a>
+        </div>
+      </section>
+
+      <section class="destinations" aria-labelledby="titulo-destinos">
+        <div class="section-tittle">
+          <h2 id="titulo-destinos">Destinos Populares</h2>
+          <hr />
+        </div>
+        <div class="destination-items">
+          <article class="item tokyo">
+            <header>
+              <div class="img-item" role="img" aria-label="Vista noturna de Tóquio com a ponte Rainbow iluminada"></div>
+              <h3 class="content-title">Tokyo</h3>
+            </header>
+            <p class="content-text">
+              Tóquio é uma cidade vibrante e cosmopolita, com seus templos
+              históricos, museus de arte moderna e arranha-céus icônicos. Não
+              perca a chance de mergulhar em sua atmosfera fascinante.
+            </p>
+            <footer>
+              <a href="#" class="button" aria-label="Ver detalhes do destino Tokyo">Ver detalhes</a>
+            </footer>
+          </article>
+          <article class="item osaka">
+            <header>
+              <div class="img-item" role="img" aria-label="Castelo de Osaka cercado por cerejeiras em flor"></div>
+              <h3 class="content-title">Osaka</h3>
+            </header>
+            <p class="content-text">
+              Osaka é uma cidade agitada e moderna no Japão. A cidade é famosa
+              por sua gastronomia deliciosa e por ser um excelente ponto de
+              partida para explorar outras cidades japonesas próximas.
+            </p>
+            <footer>
+              <a href="#" class="button" aria-label="Ver detalhes do destino Osaka">Ver detalhes</a>
+            </footer>
+          </article>
+        </div>
+      </section>
+
+      <section class="payments" aria-labelledby="titulo-pagamentos">
+        <div class="section-tittle">
+          <h2 id="titulo-pagamentos">Condições de Pagamento</h2>
+          <hr />
+        </div>
+        <div class="content-container">
+          <div class="text-content">
+            <h3 class="content-title">Parcelamento em até 12x!</h3>
+            <p class="content-text">
+              Viaje pagando em até 12 parcelas no cartão, à vista no crédito
+              com 5% de desconto ou no Pix com 10% de desconto!
+            </p>
+          </div>
+          <div class="image-gallery" aria-hidden="true">
+            <div class="image bag"></div>
+            <div class="image passport"></div>
+            <div class="image people colspan-2"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="testimonial" aria-labelledby="titulo-depoimentos">
+        <div class="section-tittle">
+          <h2 id="titulo-depoimentos">Depoimentos</h2>
+          <hr />
+        </div>
+        <div class="testimonial-container">
+          <article>
+            <header>
+              <p>
+                A Jornada foi uma das melhores agências de viagens que eu já
+                experimentei. O serviço ao cliente foi excepcional, e toda a
+                equipe foi muito atenciosa e prestativa.
+              </p>
+            </header>
+            <footer>
+              <img src="img/avatar-talita.png" alt="Foto da cliente Talita Villas Boas" width="86" height="86" loading="lazy" />
+              <div class="profile-content">
+                <h3>Talita Villas Boas</h3>
+                <div class="rating" role="img" aria-label="Nota 5 de 5">
+                  <span class="star" aria-hidden="true">★</span>
+                  <span class="star" aria-hidden="true">★</span>
+                  <span class="star" aria-hidden="true">★</span>
+                  <span class="star" aria-hidden="true">★</span>
+                  <span class="star" aria-hidden="true">★</span>
+                </div>
+              </div>
+            </footer>
+          </article>
+          <article>
+            <header>
+              <p>
+                Recomendo fortemente a agência de viagens Jornada. Eles
+                oferecem um serviço personalizado e de alta qualidade que
+                excedeu minhas expectativas em minha última viagem.
+              </p>
+            </header>
+            <footer>
+              <img src="img/avatar-amari.png" alt="Foto do cliente Amari Salin" width="86" height="86" loading="lazy" />
+              <div class="profile-content">
+                <h3>Amari Salin</h3>
+                <div class="rating" role="img" aria-label="Nota 5 de 5">
+                  <span class="star" aria-hidden="true">★</span>
+                  <span class="star" aria-hidden="true">★</span>
+                  <span class="star" aria-hidden="true">★</span>
+                  <span class="star" aria-hidden="true">★</span>
+                  <span class="star" aria-hidden="true">★</span>
+                </div>
+              </div>
+            </footer>
+          </article>
+          <article>
+            <header>
+              <p>
+                Minha viagem com a Jornada foi incrível! Recomendo muito a
+                agência para quem busca uma experiência emocionante e
+                personalizada.
+              </p>
+            </header>
+            <footer>
+              <img src="img/avatar-lauro.png" alt="Foto do cliente Lauro B. Mattos" width="86" height="86" loading="lazy" />
+              <div class="profile-content">
+                <h3>Lauro B. Mattos</h3>
+                <div class="rating" role="img" aria-label="Nota 5 de 5">
+                  <span class="star" aria-hidden="true">★</span>
+                  <span class="star" aria-hidden="true">★</span>
+                  <span class="star" aria-hidden="true">★</span>
+                  <span class="star" aria-hidden="true">★</span>
+                  <span class="star" aria-hidden="true">★</span>
+                </div>
+              </div>
+            </footer>
+          </article>
+        </div>
+      </section>
+
+      <section class="bottom-hero" aria-hidden="true">
+        <div class="hero-img"></div>
+      </section>
+    </main>
+
+    <footer class="main-footer">
+      <div class="footer-content">
+        <img src="img/logo-footer.png" alt="Jornada Viagens" width="162" height="40" loading="lazy" />
+        <p>Horário de atendimento: 08h - 20h (Segunda a Sábado)</p>
+        <p>Desenvolvido por Alura. Projeto fictício sem fins comerciais.</p>
+      </div>
+      <div class="footer-social">
+        <p>Acesse nossas redes:</p>
+        <div class="social-links">
+          <a href="#" target="_blank" rel="noopener noreferrer" title="Acesse o Twitter da Jornada Viagens">
+            <img src="img/icone-twitter.svg" alt="Twitter da Jornada Viagens" width="32" height="32" loading="lazy" />
+          </a>
+          <a href="#" target="_blank" rel="noopener noreferrer" title="Acesse o Instagram da Jornada Viagens">
+            <img src="img/icone-instagram.svg" alt="Instagram da Jornada Viagens" width="32" height="32" loading="lazy" />
+          </a>
+          <a href="#" target="_blank" rel="noopener noreferrer" title="Entre em contato pelo WhatsApp">
+            <img src="img/icone-whatsapp.svg" alt="WhatsApp da Jornada Viagens" width="32" height="32" loading="lazy" />
+          </a>
         </div>
       </div>
-    </section>
-    <section class="testimonial">
-      <div class="section-tittle">
-        <h2>Depoimentos</h2>
-        <hr />
-      </div>
-      <div class="testimonial-container">
-        <article>
-          <header>
-            <p>
-              A Jornada foi uma das melhores agências de viagens que eu já
-              experimentei. O serviço ao cliente foi excepcional, e toda a
-              equipe foi muito atenciosa e prestativa.
-            </p>
-          </header>
-          <footer>
-            <img
-              src="img/avatar-talita.png"
-              alt="Foto de perfil da cliente Talita Villas Boas"
-            />
-            <div class="profile-content">
-              <h4>Talita Villas Boas</h4>
-              <div class="rating" aria-label="Nota 5 de 5">
-                <span class="star" aria-hidden="true">★</span>
-                <span class="star" aria-hidden="true">★</span>
-                <span class="star" aria-hidden="true">★</span>
-                <span class="star" aria-hidden="true">★</span>
-                <span class="star" aria-hidden="true">★</span>
-              </div>
-            </div>
-          </footer>
-        </article>
-        <article>
-          <header>
-            <p>
-              Recomendo fortemente a agência de viagens Jornada. Eles oferecem
-              um serviço personalizado e de alta qualidade que excedeu minhas
-              expectativas em minha última viagem.
-            </p>
-          </header>
-          <footer>
-            <img
-              src="img/avatar-amari.png"
-              alt="Foto de perfil do cliente Amari Salin"
-            />
-            <div class="profile-content">
-              <h4>Amari Salin</h4>
-              <div class="rating" aria-label="Nota 5 de 5">
-                <span class="star" aria-hidden="true">★</span>
-                <span class="star" aria-hidden="true">★</span>
-                <span class="star" aria-hidden="true">★</span>
-                <span class="star" aria-hidden="true">★</span>
-                <span class="star" aria-hidden="true">★</span>
-              </div>
-            </div>
-          </footer>
-        </article>
-        <article>
-          <header>
-            <p>
-              Minha viagem com a Jornada foi incrível! Recomendo muito a agência
-              para quem busca uma experiência emocionante e personalizada.
-            </p>
-          </header>
-          <footer>
-            <img
-              src="img/avatar-lauro.png"
-              alt="Foto de perfil do cliente Lauro B. Mattos"
-            />
-            <div class="profile-content">
-              <h4>Lauro B. Mattos</h4>
-              <div class="rating" aria-label="Nota 5 de 5">
-                <span class="star" aria-hidden="true">★</span>
-                <span class="star" aria-hidden="true">★</span>
-                <span class="star" aria-hidden="true">★</span>
-                <span class="star" aria-hidden="true">★</span>
-                <span class="star" aria-hidden="true">★</span>
-              </div>
-            </div>
-          </footer>
-        </article>
-      </div>
-    </section>
+    </footer>
   </body>
 </html>
